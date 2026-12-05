@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:163B65,100:00B4D8&height=230&section=header&text=Anil%20Verma&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20Student&descSize=20&descAlignY=58" alt="Anil Verma" />
+<img width="100%" src="./assets/eclipse-banner.svg" alt="ANIL VERMA — Software Engineering Student — Turning ideas into digital experiences" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=58D9FF&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Full-Stack+Development+Enthusiast;Building+Practical+Applications;Turning+Ideas+Into+Digital+Experiences" alt="Animated introduction" />
 
@@ -133,6 +133,6 @@ Open to internships, collaborations and new learning opportunities.
 
 **Thanks for visiting my profile!**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:163B65,100:00B4D8&height=120&section=footer" alt="" />
+<img width="100%" src="./assets/eclipse-footer.svg" alt="Eclipse X footer" />
 
 </div>
