@@ -12,48 +12,42 @@
 
 ---
 
-## 01 / Developer Terminal
+## 👨‍💻 About Me
 
-```text
-anil@eclipse:~$ whoami
-Anil Verma | Software Engineering Student
+I am a Software Engineering student who enjoys exploring how interfaces, application logic and databases come together to create practical software solutions.
 
-anil@eclipse:~$ cat developer.json
-{
-  "education": "B.Tech Computer Engineering (Software Engineering)",
-  "institution": "MIT Academy of Engineering, Pune",
-  "academic_years": "2024-2028",
-  "focus": "Full-stack development",
-  "learning": ["React", "TypeScript", "Backend development"],
-  "status": "Open to internships and collaborations"
-}
+- 🎓 B.Tech in Computer Engineering (Software Engineering), MIT Academy of Engineering, Pune (2024–2028)
+- 💻 Interested in full-stack development and software engineering
+- 🌱 Developing my skills in React, TypeScript and backend development
+- 🤝 Open to internships, collaborations and learning opportunities
 
-anil@eclipse:~$ echo $MISSION
-Turning ideas into digital experiences.
-```
-
-## 02 / Developer Status
-
-| Area | Focus |
-| :--- | :--- |
-| Application development | Full-stack web applications and REST APIs |
-| Project experience | MAVI, FinanceSafe, Block Mint |
-| Learning | React, TypeScript and backend development |
-| Opportunities | Internships and collaborations |
+> Turning ideas into digital experiences.
 
 ---
 
-## 03 / Technical Arsenal
+## 🛠️ Technical Arsenal
 
-Technologies studied or used in projects.
+Technologies I have studied or used in projects.
 
-| Domain | Technologies |
-| :--- | :--- |
-| Languages | <img src="https://skillicons.dev/icons?i=c,java,py,js,ts&amp;theme=dark" alt="C, Java, Python, JavaScript, TypeScript" /> |
-| Frontend | <img src="https://skillicons.dev/icons?i=html,css,react&amp;theme=dark" alt="HTML, CSS, React" /> |
-| Backend | <img src="https://skillicons.dev/icons?i=nodejs,express,spring&amp;theme=dark" alt="Node.js, Express, Spring Boot" /> |
-| Databases | <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&amp;theme=dark" alt="MongoDB, MySQL, PostgreSQL" /> |
-| Tools | <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,vercel&amp;theme=dark" alt="Git, GitHub, VS Code, Eclipse, Vercel" /> · Render |
+### Languages
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-B59B00?style=for-the-badge&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+### Frontend
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white)
+
+### Backend
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+
+### Databases
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-008B80?style=for-the-badge&logo=render&logoColor=white)
 
 ---
 
