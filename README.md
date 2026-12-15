@@ -57,6 +57,16 @@ Technologies I have studied or used in projects.
 
 ---
 
+### More from my coursework
+
+| Project | What the source demonstrates |
+| :--- | :--- |
+| [SmartCalc](https://github.com/anil-4115/JavascriptCalculator) | Browser events, calculation steps, and a saved theme preference. |
+| [WeatherStation](https://github.com/anil-4115/weatherStationSystem) | An Express API that validates, filters, and stores manually entered observations. |
+| [BudgetTrack](https://github.com/anil-4115/budget-tracking-api) | A React interface and an Express API for MongoDB-backed transactions. |
+
+---
+
 ## 05 / Education & Experience
 
 **MIT Academy of Engineering, Pune** — B.Tech, Computer Engineering (Software Engineering), 2024–2028.
